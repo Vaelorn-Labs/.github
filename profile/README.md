@@ -1,12 +1,8 @@
 ![Vaelorn](./assets/vaelorn-banner.webp)
 
-<p align="center"><em>Solving tomorrow's problems today.</em></p>
-
 ## About
 
 Vaelorn is an independent research and engineering initiative focused on quantitative finance, computational intelligence, and advanced software systems.
-
-Founded by [Sukesan Selva](https://github.com/sukesan7), a software engineering graduate with interests in financial markets, machine learning, and high-performance computing.
 
 ## Divisions
 
